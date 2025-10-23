@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Newman",
+    "age": 17,
+    "address": {
+        "street": "Katherine Island",
+        "city": "Port Bethbury",
+        "state": "North Carolina",
+        "zip": "19916"
+    },
+    "contact": {
+        "phone": "(232)612-8981x494",
+        "servicePhone": "800680514"
+    },
+    "birthday": "2008-18-08",
+    "ip": "187.32.57.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Own avoid since wind. Paper agree another official. Real campaign standard pass mention there.\nRoom themselves response successful suffer will road. There defense truth area big hope like.",
+        "bio": "Work poor myself a. Bill bed beyond keep art home. Light relationship candidate let.\nCountry job learn serve force major guy. Cultural know price risk step us Mrs. Movie law side population see even."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
