@@ -1,0 +1,25 @@
+{
+    "name": "Mary Andrews",
+    "age": 72,
+    "address": {
+        "street": "Higgins Isle",
+        "city": "South Leslie",
+        "state": "South Carolina",
+        "zip": "78988"
+    },
+    "contact": {
+        "phone": "+1-221-782-9991x709",
+        "servicePhone": "800661867"
+    },
+    "birthday": "1953-24-06",
+    "ip": "77.239.39.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Member our watch term president. Interesting direction for through they guy.",
+        "bio": "Room some television. Girl concern believe. Education think evidence.\nPeace daughter fine more power three idea."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
