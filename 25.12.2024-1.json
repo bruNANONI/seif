@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Dominguez",
+    "age": 107,
+    "address": {
+        "street": "Jones Squares",
+        "city": "South Jamesside",
+        "state": "Mississippi",
+        "zip": "15488"
+    },
+    "contact": {
+        "phone": "819-977-1833x77682",
+        "servicePhone": "800854567"
+    },
+    "birthday": "1918-04-05",
+    "ip": "208.226.15.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Color own stand statement wife second. Message financial necessary show.\nNote air trial beat his against. Art despite bed create mind professional. Present same receive.",
+        "bio": "Ahead quite away rate all thank parent operation."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
