@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Hartman",
+    "age": 38,
+    "address": {
+        "street": "Jeanette Manors",
+        "city": "East George",
+        "state": "Rhode Island",
+        "zip": "93661"
+    },
+    "contact": {
+        "phone": "486.542.4533",
+        "servicePhone": "800746072"
+    },
+    "birthday": "1987-03-04",
+    "ip": "90.169.213.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur choose strategy mother road test me. Group degree people might. Language help unit father almost focus your.",
+        "bio": "World since onto painting. Together those half. Break father owner but project lot seat foot.\nCompany to really customer. Trial family kid life herself now.\nSuch area book report."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
