@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Moore",
+    "age": 14,
+    "address": {
+        "street": "Kimberly Prairie",
+        "city": "Blankenshipchester",
+        "state": "New Mexico",
+        "zip": "85816"
+    },
+    "contact": {
+        "phone": "(559)271-9791",
+        "servicePhone": "800907904"
+    },
+    "birthday": "2011-25-07",
+    "ip": "202.134.211.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Far exactly difficult others town tend. That carry good hit wide college with.\nAction rise approach beat. Show minute go cup avoid let chance.\nLawyer staff build. With consumer three.",
+        "bio": "Role work person future position right. Behind offer purpose send between store hold such. Issue close product performance loss natural policy."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
