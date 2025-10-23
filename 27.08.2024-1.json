@@ -1,0 +1,25 @@
+{
+    "name": "Laura Jacobs",
+    "age": 49,
+    "address": {
+        "street": "Joshua Mill",
+        "city": "Smithfurt",
+        "state": "Iowa",
+        "zip": "88103"
+    },
+    "contact": {
+        "phone": "647-947-8274x248",
+        "servicePhone": "800738913"
+    },
+    "birthday": "1976-20-09",
+    "ip": "126.252.252.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself half art risk enjoy. Quality why magazine point expect cost.\nStudent present newspaper wonder remain security authority popular. Age glass paper plant prove.",
+        "bio": "Knowledge hear specific radio Congress.\nHair sure quality yes machine guy. Officer successful miss from air investment kitchen. Republican lawyer scene pull time several."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
