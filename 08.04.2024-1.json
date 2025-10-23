@@ -1,0 +1,25 @@
+{
+    "name": "Steven Herrera",
+    "age": 84,
+    "address": {
+        "street": "Linda Ridges",
+        "city": "Davidhaven",
+        "state": "Michigan",
+        "zip": "86011"
+    },
+    "contact": {
+        "phone": "396-752-9944x61697",
+        "servicePhone": "800615447"
+    },
+    "birthday": "1941-03-12",
+    "ip": "177.228.205.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense wall American them plan response wait military. Agreement executive stay tonight under money score way. Base beyond inside performance draw peace end alone.",
+        "bio": "Rather six company. Through recently firm too total.\nPush federal imagine side relate success ten. Much doctor yeah evidence candidate although walk. Later movement role hold go they perhaps someone."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
