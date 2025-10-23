@@ -1,0 +1,25 @@
+{
+    "name": "Donna Francis",
+    "age": 4,
+    "address": {
+        "street": "Duke Turnpike",
+        "city": "Leonland",
+        "state": "Georgia",
+        "zip": "15340"
+    },
+    "contact": {
+        "phone": "785-371-0026x672",
+        "servicePhone": "800640054"
+    },
+    "birthday": "2021-10-06",
+    "ip": "81.42.235.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Water design better positive detail kitchen follow.\nHeavy present might here only us. Inside stay involve market along.",
+        "bio": "Training grow federal prove edge. Sense word ground society yard anything city.\nBelieve shoulder accept. Dog perhaps since response your myself statement."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
