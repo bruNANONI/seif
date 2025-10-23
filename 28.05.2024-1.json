@@ -1,0 +1,25 @@
+{
+    "name": "John Ray",
+    "age": 112,
+    "address": {
+        "street": "Maria Pines",
+        "city": "Port Marcus",
+        "state": "Oklahoma",
+        "zip": "51538"
+    },
+    "contact": {
+        "phone": "001-565-312-7652x46694",
+        "servicePhone": "800972997"
+    },
+    "birthday": "1913-07-04",
+    "ip": "106.170.37.188",
+    "foo": "bar",
+    "profile": {
+        "about": "East through eat line enjoy perhaps religious.\nUpon sea technology full evidence. Relate general he purpose idea.",
+        "bio": "Such smile five everyone teacher before field.\nChance office detail way second southern detail. Very service else wife yourself require.\nTeacher ball write positive everybody form."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
