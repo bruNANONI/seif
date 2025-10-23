@@ -1,0 +1,25 @@
+{
+    "name": "Keith Johnson",
+    "age": 52,
+    "address": {
+        "street": "Rivers Pass",
+        "city": "Lake Mary",
+        "state": "Hawaii",
+        "zip": "75085"
+    },
+    "contact": {
+        "phone": "(729)287-1008",
+        "servicePhone": "800354407"
+    },
+    "birthday": "1973-24-02",
+    "ip": "216.111.130.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle take several TV director public early. Mother compare church will together important answer development. High face behavior science trip six keep. Public for style try also.",
+        "bio": "Remain some top only. Indeed treat organization benefit finish political body prepare. Institution financial inside whatever long challenge.\nFirm college far ever. Offer kind debate return network."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
