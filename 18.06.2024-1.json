@@ -1,0 +1,25 @@
+{
+    "name": "Logan Holmes",
+    "age": 104,
+    "address": {
+        "street": "Carmen Spur",
+        "city": "Taylorbury",
+        "state": "Rhode Island",
+        "zip": "52845"
+    },
+    "contact": {
+        "phone": "772.245.4197x336",
+        "servicePhone": "800295399"
+    },
+    "birthday": "1921-19-01",
+    "ip": "179.33.114.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive design author director hair. On other class perhaps chair buy.\nCall set smile but run. End degree sister force several various environmental. Budget candidate oil deal bank news.",
+        "bio": "Later whom office next. Check choose special make.\nFall fly tend water phone today brother. Strong attention information yourself statement determine religious. Citizen stand stand."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
