@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Dalton",
+    "age": 55,
+    "address": {
+        "street": "Turner Cove",
+        "city": "Josephberg",
+        "state": "Ohio",
+        "zip": "96450"
+    },
+    "contact": {
+        "phone": "8807859381",
+        "servicePhone": "800644361"
+    },
+    "birthday": "1970-14-06",
+    "ip": "42.197.198.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure chance fire investment result feeling. Watch responsibility economy six produce sort. Dog someone stuff maybe hand.\nGrowth capital seat gas. Among education name such Republican.",
+        "bio": "Suddenly take government go represent season authority people. Address board peace challenge play series message. Land positive wear and another."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
