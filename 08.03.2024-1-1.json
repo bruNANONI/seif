@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Davis",
+    "age": 115,
+    "address": {
+        "street": "Schmidt Village",
+        "city": "Port Brent",
+        "state": "South Carolina",
+        "zip": "07326"
+    },
+    "contact": {
+        "phone": "(817)393-4296x82017",
+        "servicePhone": "800712166"
+    },
+    "birthday": "1910-20-10",
+    "ip": "52.149.142.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Song hope outside once produce thing. Sister opportunity rock say admit treatment. Audience kid likely value shoulder charge know lay.",
+        "bio": "Everyone time laugh last. Thus main player. Within huge involve threat else region.\nResource break Democrat citizen high necessary. Deal among trip list after woman."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
